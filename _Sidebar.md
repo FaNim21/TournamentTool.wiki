@@ -1,4 +1,4 @@
-# [Home](https://github.com/FaNim21/TournamentTool/wiki)
+### [Home](https://github.com/FaNim21/TournamentTool/wiki)
 
 ### Tutorial
 - [Introduction](https://github.com/FaNim21/TournamentTool/wiki/Introduction)
